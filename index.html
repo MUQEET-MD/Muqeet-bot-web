@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MUQEET-MD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🤖 MUQEET-MD BOT</h1>
+    <p>Enter your Session ID below:</p>
+    <input type="text" id="session" placeholder="Paste your session ID here">
+    <button onclick="deploy()">🚀 Deploy Bot</button>
+    <p id="status"></p>
+  </div>
+
+  <script>
+    function deploy() {
+      const session = document.getElementById('session').value;
+      if (!session) {
+        document.getElementById('status').innerText = "⚠️ Please enter session ID";
+        return;
+      }
+      document.getElementById('status').innerText = "✅ Bot deployed with session: " + session;
+    }
+  </script>
+</body>
+</html>
